@@ -457,7 +457,7 @@
       letter-spacing="2.5">WWW.ABOUT.ME</text>
 
     <g transform="translate(348, 180)">
-      <text x="0" y="6" class="serif" font-size="27" letter-spacing="0.5">Nguyễn Mạnh</text>
+      <text x="0" y="6" class="serif" font-size="27" letter-spacing="0.5">Nguyen Manh</text>
       <rect x="180" y="-14" width="10" height="22" fill="#A7D8F5" stroke="#181A1F" stroke-width="1"
         class="caret" />
       <text x="0" y="28" class="muted" font-size="12" font-weight="700">// Backend Dev • Automation
